@@ -60,4 +60,4 @@ Finally, click on the "Name" tab at the top and give the new relationship a name
 
 That's it! Click OK at the bottom to finish creating the relationship.
 
-With the first relationship configured, you can now analyze and synchronize your file.
+With the first relationship configured, you can now [analyze and synchronize your file](https://github.com/HighEncryption/SyncPro/wiki/Analyze-Relationship).
